@@ -6,7 +6,7 @@ const fs = new VirtualFS({
   "/home/analyst/a.txt": "banana\napple\ncherry\napple\n",
   "/home/analyst/n.txt": "10 x\n9 y\n100 z\n",
   "/home/analyst/csv.txt": "id,name,role\n1,alice,admin\n2,bob,user\n",
-  "/home/analyst/.secret": "aGVsbG8gd29ybGQ=\n",
+  "/home/analyst/.secret": "aGVsbG8gd29ybGQ=\n", // "hello world" secretscan:ignore
   "/home/analyst/sub/deep/file.log": "ERROR one\nok\nerror two\n",
 });
 const sh = (line: string, cwd = "/home/analyst") => run(line, fs, cwd);
