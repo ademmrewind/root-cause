@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Root Cause — an incident response terminal game</title>
+    <meta name="description" content="A browser terminal puzzle: investigate a breached web shop with grep, sort, uniq and friends, and find out exactly what happened." />
+    <meta name="theme-color" content="#050807" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <header class="hud">
+      <div class="brand"><span class="cursor-block"></span> ROOT CAUSE</div>
+      <div class="mission">
+        <div id="mission-title"></div>
+        <div id="mission-question"></div>
+      </div>
+      <nav id="pips" aria-label="Missions"></nav>
+    </header>
+    <main id="terminal" class="crt">
+      <div id="screen" role="log" aria-live="polite"></div>
+      <label class="input-line">
+        <span id="prompt"></span>
+        <input id="input" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Command" />
+      </label>
+    </main>
+    <footer class="foot">
+      A simulation: generated logs, documentation IP addresses, nothing leaves your browser ·
+      <a href="https://github.com/ademmrewind/root-cause" target="_blank" rel="noopener">source</a>
+    </footer>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

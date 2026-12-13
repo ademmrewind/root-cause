@@ -1,0 +1,19 @@
+{
+  "name": "root-cause",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A terminal puzzle game about incident response: investigate a breached server with grep, sort and friends.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}
